@@ -1,0 +1,5 @@
+{% extends "base.html" %}
+{% block content %}<h1>{{ heading }}</h1>
+<p>Employee codes must start with EMP followed by digits, e.g. EMP005.</p>
+<form method="post">{% csrf_token %}{{ form.as_p }}<button type="submit">Save</button></form>
+<p><a href="{% url 'hr:directory' %}">Cancel</a></p>{% endblock %}

@@ -1,0 +1,4 @@
+{% extends "base.html" %}
+{% block content %}<h1>Delete {{ employee.pk }}?</h1><p>Use fictional test records only.</p>
+<form method="post">{% csrf_token %}<button type="submit">Confirm delete</button></form>
+<a href="{% url 'hr:employee_detail' employee.pk %}">Cancel</a>{% endblock %}

@@ -1,0 +1,5 @@
+{% extends "base.html" %}
+{% block title %}Employees | TSSL training{% endblock %}
+{% block content %}<h1>Employee directory</h1><p><a href="{% url 'hr:employee_create' %}">Add employee</a></p>
+<ul>{% for employee in employees %}<li>{{ employee.employee_code }} – <a href="{% url 'hr:employee_detail' employee.pk %}">{{ employee.full_name }}</a> ({{ employee.department }})
+{% if employee.active %}Active{% else %}Inactive{% endif %} <a href="{% url 'hr:employee_edit' employee.pk %}">Edit</a></li>{% empty %}<li>No employees found.</li>{% endfor %}</ul>{% endblock %}

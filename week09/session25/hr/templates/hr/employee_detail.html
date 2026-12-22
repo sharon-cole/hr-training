@@ -1,0 +1,15 @@
+{% extends "base.html" %}
+{% block content %}
+<h1>{{ employee.full_name }}</h1>
+<dl>
+    <dt>Code</dt><dd>{{ employee.pk }}</dd>
+    <dt>Department</dt><dd>{{ employee.department }}</dd>
+    <dt>Start date</dt><dd>{{ employee.start_date }}</dd>
+    <dt>Status</dt><dd>{{ employee.active|yesno:"Active,Inactive" }}</dd>
+</dl>
+<p>
+    <a href="{% url 'hr:employee_edit' employee.pk %}">Edit</a> |
+    <a href="{% url 'hr:employee_delete' employee.pk %}">Delete</a>
+</p>
+<p><a href="{% url 'hr:directory' %}">Back to directory</a></p>
+{% endblock %}

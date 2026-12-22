@@ -1,0 +1,6 @@
+Guided checkpoint; merge these new/changed files relative to the previous checkpoint.
+hr/templates/hr/directory.html
+hr/templates/hr/employee_confirm_delete.html
+hr/templates/hr/employee_detail.html
+hr/urls.py
+hr/views.py
